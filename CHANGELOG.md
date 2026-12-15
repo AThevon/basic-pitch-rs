@@ -8,6 +8,19 @@ Until 1.0.0, a minor version bump (0.x.0) may contain breaking changes.
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-15
+
+### Security
+
+- serde_json moves to 1.0.157, which fixes RUSTSEC-2026-0649 and RUSTSEC-2026-0650
+  (lockfile of the command-line tool).
+
+### Changed
+
+- The lockfile of the command-line tool moves to tract 0.23.11, along with patch
+  updates of serde, anyhow, clap, rubato and sha2.
+- `CITATION.cff` now carries the current version.
+
 ## [0.2.0] - 2026-11-16
 
 ### Changed
@@ -67,6 +80,7 @@ Until 1.0.0, a minor version bump (0.x.0) may contain breaking changes.
   a warning, where Python turns it into a negative index and drops nearly every
   note.
 
-[Unreleased]: https://github.com/AThevon/basic-pitch-rs/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/AThevon/basic-pitch-rs/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/AThevon/basic-pitch-rs/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/AThevon/basic-pitch-rs/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/AThevon/basic-pitch-rs/releases/tag/v0.1.0
